@@ -1,0 +1,41 @@
+<head>
+  <style>
+    
+    .container {  display: grid;
+    grid-template-columns: 0.5fr 1.3fr 1.2fr 1fr;
+    grid-template-rows: 0.2fr 0.7fr 2.1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "Logo . . ."
+      "Menu_1 Title Title Title"
+      "Menu_1 Text_1 Image_1 Image_1";
+    
+  }
+  
+  .Logo { grid-area: Logo; }
+  
+  .Text_1 { grid-area: Text_1; background-color:ff3080;}
+  
+  .Menu_1 { grid-area: Menu_1; }
+  
+  .Image_1 { grid-area: Image_1; }
+  
+  .Title { grid-area: Title;
+    color:springgreen }
+  </style>
+</head>
+
+
+<body bgcolor="black">
+    
+  <div class="container">
+    <div class="Title"><h1>Hello and welcome to my website! :D</h1></div>
+    <div class="Image_1"><a href=oc_page.html><img src="Assets/Minimalist_Vathe.png" alt="picture of a character" style = "height:600;
+            width:1000;"></a></div>
+    <div class="Logo"></div>
+    <div class="Text_1"><p>This is a mini project I'm working on for my portfolio! It's been realy fun so far as I love HTML</p></div>
+    <div class="Menu_1"></div>
+  
+</div>
+</body>
